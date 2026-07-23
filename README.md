@@ -1,6 +1,6 @@
-<h1 align="center">Dicone OLA</h1>
+<h1 align="center">Lord Coding</h1>
 <p align="center">
-  <em>alias</em> &nbsp;<strong>Lord</strong>
+  <em>alias</em> &nbsp;<strong>Dicone Ola</strong>
 </p>
 
 <p align="center">
@@ -17,11 +17,12 @@
 
 > *« Le monde est un terrain de jeu, et je suis là pour le coder. »*
 
-Je suis **Dicone OLA**, développeur **Fullstack Web & Mobile** — à l'aise aussi bien côté front que côté back, du navigateur jusqu'à l'app native.
+Je suis **Lord Coding**, développeur **Fullstack Web & Mobile**, à l'aise aussi bien côté frontend que backend, du navigateur jusqu'aux applications mobiles natives.
+Le développement est pour moi un apprentissage permanent comme **Mahoraga** je m'adapte à chaque défi, j'absorbe les nouvelles technologies, j'analyse les bugs et je transforme chaque difficulté en opportunité de progresser. Chaque projet me pousse à sortir de ma zone de confort et à devenir un meilleur développeur tout en abordant également chaque projet avec l'état d'esprit de devenir meilleur que la version de moi-même d'hier. 
+Un nouveau framework est un nouveau défi, une application terminée est une étape franchie, et la suivante est déjà en préparation.
 
-Mon rapport au code ressemble à celui d'un assassin dans **Assassin's Creed** : je repère la cible (le bug, la feature, le projet), je planifie l'approche avec précision, et j'exécute proprement — sans laisser de trace inutile dans le code. Chaque architecture propre est une synchronisation réussie avec l'Animus. 🦅
-
-Côté énergie, j'emprunte celle de **Goku** : je ne m'arrête pas à mon niveau actuel, je pousse toujours plus loin. Chaque nouveau framework, chaque nouveau projet est un entraînement de plus avant le prochain tournoi. 🐉
+Cette progression s'accompagne de rigueur à l'image d'un **Credo**, je préfère observer, comprendre et agir avec précision. J'aime produire un code clair, maintenable et propre, où chaque décision est réfléchie et chaque commit a sa raison d'être.
+Enfin, lorsque les défis deviennent plus grands, je garde la détermination d'un **Chevalier de Bronze** afin de continuer à avancer, apprendre sans relâche et donner le meilleur de moi-même jusqu'au bout.
 
 En dehors du code, tu me retrouveras à :
 - 🎮 Explorer des open worlds et terminer des quêtes secondaires à 3h du matin
@@ -82,13 +83,13 @@ En dehors du code, tu me retrouveras à :
 ## 📊 Statistiques GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lord-Coding&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Lord-Coding&show_icons=true&theme=tokyonight&hide_border=true&locale=fr&cache_seconds=1800" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lord-Coding&theme=tokyonight&hide_border=true&locale=fr" />
+  <img src="https://streak-stats.demolab.com/?user=Lord-Coding&theme=tokyonight&hide_border=true&locale=fr" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lord-Coding&layout=compact&theme=tokyonight&hide_border=true&locale=fr" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lord-Coding&layout=donut&theme=tokyonight&hide_border=true&locale=fr&cache_seconds=1800" />
 </p>
 
 ---
@@ -103,4 +104,5 @@ En dehors du code, tu me retrouveras à :
 
 <p align="center">
   <em>Codé avec ☕, de la musique lo-fi et l'esprit d'un Super Saiyan.</em>
+  <em>S'adapter. Apprendre. Construire. Évoluer.</em>
 </p>
