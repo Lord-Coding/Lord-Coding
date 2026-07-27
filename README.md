@@ -97,8 +97,20 @@ En dehors du code, tu me retrouveras à :
 ## 🐉 Citation du jour
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <img
+    src="https://readme-typing-svg.demolab.com?  font=Fira+Code&weight=600&size=21&pause=1500&color=A855F7&center=true&vCenter=true&width=900&lines=Je+me+suis+adapt%C3%A9+encore+et+encore...;J'ai+lutt%C3%A9+%C3%A0+nouveau.;J'ai+%C3%A9chou%C3%A9.;Encore.;Encore.;Encore...;Puis+j'ai+r%C3%A9ussi.;Puis+j'ai+encore+%C3%A9chou%C3%A9.;Puis+j'ai+encore+r%C3%A9ussi.;L'apprentissage+ne+s'arr%C3%AAte+jamais.;Chaque+%C3%A9chec+est+une+le%C3%A7on.;Chaque+r%C3%A9ussite+est+un+nouveau+d%C3%A9part.;Continuer.+S'adapter.+Apprendre.+R%C3%A9ussir."
+    alt="Lord Coding Creed"
+  />
 </p>
+
+## 🐉 Le Credo
+
+```text
+Je me suis adapté encore et encore,
+et puis j'ai lutté à nouveau,
+...
+Continuer. S'adapter. Apprendre. Réussir.
+```
 
 ---
 
