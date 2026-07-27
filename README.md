@@ -1,6 +1,6 @@
 <h1 align="center">Lord Coding</h1>
 <p align="center">
-  <em>alias</em> &nbsp;<strong>Dicone Ola</strong>
+  <em>alias</em> &nbsp;<strong>Victoria Dicone Ola</strong>
 </p>
 
 <p align="center">
