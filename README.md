@@ -1,108 +1,67 @@
-<h1 align="center">Lord Coding</h1>
-<p align="center">
-  <em>alias</em> &nbsp;<strong>Victoria Dicone Ola</strong>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Lord-Coding&label=Vues%20du%20profil&color=blueviolet&style=flat" alt="Lord-Coding" />
-</p>
+# 🐉 Le Credo du Développeur
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=750&lines=D%C3%A9veloppeur+Fullstack+Web+%26+Mobile;Passionn%C3%A9+de+jeux+vid%C3%A9o+%26+d'animes;Constructeur+de+solutions%2C+pixel+par+pixel." alt="Typing SVG" />
-</p>
+<img src="https://img.shields.io/badge/LORD__CODING-1a1b27?style=for-the-badge&logo=github&logoColor=A855F7&labelColor=1a1b27&color=1a1b27" alt="Lord Coding"/>
+<img src="https://img.shields.io/badge/FULL_STACK_DEVELOPER-1a1b27?style=for-the-badge&color=7AA2F7" alt="Full Stack"/>
+<img src="https://img.shields.io/badge/ADAPT_•_LEARN_•_EVOLVE-1a1b27?style=for-the-badge&color=7DCFFF" alt="Adapt Learn Evolve"/>
 
----
+<br/>
 
-## ⚔️ À propos de moi
+╔══════════════════════════════════════════════════════════════╗
 
-> *« Le monde est un terrain de jeu, et je suis là pour le coder. »*
+```
+> system.boot("lord_coding.dev")
+> loading credo... ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ 100%
+```
 
-Je suis **Lord Coding**, développeur **Fullstack Web & Mobile**, à l'aise aussi bien côté frontend que backend, du navigateur jusqu'aux applications mobiles natives.
-Le développement est pour moi un apprentissage permanent comme **Mahoraga** je m'adapte à chaque défi, j'absorbe les nouvelles technologies, j'analyse les bugs et je transforme chaque difficulté en opportunité de progresser. Chaque projet me pousse à sortir de ma zone de confort et à devenir un meilleur développeur tout en abordant également chaque projet avec l'état d'esprit de devenir meilleur que la version de moi-même d'hier. 
-Un nouveau framework est un nouveau défi, une application terminée est une étape franchie, et la suivante est déjà en préparation.
+╚══════════════════════════════════════════════════════════════╝
 
-Cette progression s'accompagne de rigueur à l'image d'un **Credo**, je préfère observer, comprendre et agir avec précision. J'aime produire un code clair, maintenable et propre, où chaque décision est réfléchie et chaque commit a sa raison d'être.
-Enfin, lorsque les défis deviennent plus grands, je garde la détermination d'un **Chevalier de Bronze** afin de continuer à avancer, apprendre sans relâche et donner le meilleur de moi-même jusqu'au bout.
+<br/>
 
-En dehors du code, tu me retrouveras à :
-- 🎮 Explorer des open worlds et terminer des quêtes secondaires à 3h du matin
-- 📺 Regarder des arcs entiers d'animes en une seule nuit (DBZ est dans une catégorie à part)
-- 🧠 Réfléchir à la prochaine app qui va changer quelque chose dans ma vie ou dans la votre
+```
+Je me suis adapté encore et encore,
+et puis j'ai lutté à nouveau,
 
----
+🟥 et j'ai échoué,
+🟥 et échoué, et échoué, et échoué,
+🟥 et échoué, et échoué, et échoué, et échoué,
 
-## 🌐 Me retrouver
+🟩 et réussi,
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/dicone-victoria-ola-595a28386" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Dicone%20OLA-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Lord-Coding" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Lord--Coding-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+🟥 et échoué, et échoué, et échoué, et échoué, et échoué, et échoué,
 
----
+🟩 et réussi,
 
-## 🛠️ Langages & Outils
+🟥 et échoué, et échoué, et échoué,
+🟩 et réussi, 🟥 et échoué,
+🟥 et échoué, 🟩 et réussi,
+🟩 et réussi, 🟥 et échoué,
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,ts,js,html,css,sass,tailwind,bootstrap&perline=10" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,python,java,cs,cpp&perline=10" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,firebase,supabase,prisma&perline=10" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=androidstudio,vite,npm,babel,jquery,regex,md&perline=10" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,figma,xd,netlify,vercel,heroku&perline=10" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,pycharm,eclipse,sublime,powershell,bash,windows&perline=10" />
-</p>
+🟩 et réussi, et réussi, et réussi,
+🟩 et réussi, et réussi, et réussi.
+```
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socket.io&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/WinDev-003366?style=for-the-badge&logoColor=white" />
-</p>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
----
+<img src="https://img.shields.io/badge/🟪_MESSAGE_FINAL-A855F7?style=for-the-badge&labelColor=1a1b27" alt="Message final"/>
 
-## 📊 Statistiques GitHub
+```
+L'apprentissage ne s'arrête jamais.
+Chaque échec est une leçon.
+Chaque réussite est un nouveau départ.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lord-Coding&show_icons=true&theme=tokyonight&hide_border=true&locale=fr&cache_seconds=1800" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Lord-Coding&theme=tokyonight&hide_border=true&locale=fr" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lord-Coding&layout=donut&theme=tokyonight&hide_border=true&locale=fr&cache_seconds=1800" />
-</p>
+Le véritable objectif n'est pas d'être meilleur que les autres,
+mais de devenir la meilleure version de soi-même,
+peu importe le temps, les sacrifices ou les efforts que cela exige.
 
----
+>> Continuer. S'adapter. Apprendre. Réussir. 
+```
 
-## 🐉 Citation du jour
+<br/>
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
+<sub>「適応こそ進化。」</sub>
+<br/>
+<sub><i>Adaptation is evolution.</i></sub>
 
----
-
-<p align="center">
-  <em>Codé avec ☕, de la musique lo-fi et l'esprit d'un Super Saiyan.</em>
-  <em>S'adapter. Apprendre. Construire. Évoluer.</em>
-</p>
+</div>
